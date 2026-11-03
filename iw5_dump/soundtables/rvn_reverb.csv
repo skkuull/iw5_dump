@@ -1,0 +1,16 @@
+reverb_names,comments,roomtype,drylevel,wetlevel,fadetime
+rvb_pybk_ext_normal,,city,1,0.1,2
+rvb_pybk_ext_sandstorm,,city,1,0.1,2
+rvb_pybk_int_shiphull,,alley,1,0.2,4
+rvb_pybk_int_room,,livingroom,1,0.2,4
+rvb_pybk_intrg_room,,room,1,0.63,4
+rvb_pybk_int_building,,livingroom,1,0.15,4
+rvb_pybk_int_tunnel,,cave,1,0.31622776,2
+rvb_pybk_int_open,,stonecorridor,1,0.31622776,2
+rvb_pybk_door_breach,,hangar,1,1,0.1
+rvb_pybk_int_comp,Internal Compound,stonecorridor,1,0.1,0.15
+reverb_hijk_jet,,paddedcell,1,1,1
+reverb_hijk_none,,paddedcell,1,0,1
+reverb_hijk_jet_crashed,,stonecorridor,1,0.05,1
+reverb_hijk_exterior,,forest,1,0.2,1
+reverb_markarov,,stonecorridor,1,0.1,1

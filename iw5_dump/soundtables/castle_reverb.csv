@@ -1,0 +1,12 @@
+reverb_names,comments,roomtype,drylevel,wetlevel,fadetime
+castle_ruins,,mountains,0.9,0.2,2
+castle_security_office,,stoneroom,0.9,0.2,2
+castle_prison,,cave,0.9,0.1,2
+castle_corridor,,alley,0.9,0.2,2
+castle_courtyard_bldg,,alley,0.9,0.2,2
+castle_bridge,,city,0.9,0.2,2
+castle_wetwall,,sewerpipe,0.9,0.3,3
+castle_kitchen,,bathroom,0.9,0.15,2
+castle_courtyard,,parkinglot,0.9,0.2,2
+castle_interior,,livingroom,0.9,0.2,2
+castle_ruins_gate,,alley,0.9,0.3,2

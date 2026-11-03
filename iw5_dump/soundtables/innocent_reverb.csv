@@ -1,0 +1,7 @@
+reverb_names,comments,roomtype,drylevel,wetlevel,fadetime
+innocent,,parkinglot,0.9,0.3,2
+london_tube,,cave,0.9,0.12,2
+london_tube_tunnel,,cave,0.9,0.12,2
+london_tube_ext,,city,0.9,0.2,2
+london_station,,stonecorridor,0.9,0.2,2
+london_westminster,,city,1,0.15,2

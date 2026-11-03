@@ -1,0 +1,9 @@
+reverb_names,comments,roomtype,drylevel,wetlevel,fadetime
+hamburg_helicopter,,stonecorridor,0.9,0.2,2
+hamburg_beach,,city,0.9,0.2,2
+hamburg_tank_city,,city,0.9,0.2,2
+hamburg_tank_garage,,cave,0.9,0.25,2
+hamburg_tank_interior,,bathroom,0.9,0.2,2
+hamburg_garage,,cave,0.9,0.1,2
+hamburg_city,,city,0.9,0.2,2
+hamburg_crowsnest_int,,stoneroom,0.9,0.3,3

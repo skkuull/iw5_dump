@@ -1,0 +1,11 @@
+reverb_names,comments,roomtype,drylevel,wetlevel,fadetime
+rescue_2_elevator,,sewerpipe,0.9,0.15,2
+rescue_2_mine,,cave,0.9,0.1,2
+rescue_2_office,,stoneroom,0.9,0.25,2
+rescue_2_hangar,,hangar,0.9,0.1,2
+rescue_2_stairs,,stonecorridor,0.9,0.2,2
+rescue_2_pit,,quarry,0.9,0.05,2
+rescue_2_container,,bathroom,0.9,0.3,2
+rescue_2_pipes,,sewerpipe,0.9,0.3,3
+rescue_2_cavern_entrance,,arena,0.9,0.3,2
+rescue_2_cavern,,cave,0.9,0.15,2

@@ -1,0 +1,11 @@
+reverb_names,comments,roomtype,drylevel,wetlevel,fadetime
+london_uav,,city,0.9,0.2,2
+london_docks,,city,0.9,0.2,2
+london_container,,bathroom,0.9,0.3,2
+london_pipes,,sewerpipe,0.9,0.4,3
+london_warehouse,,stoneroom,0.9,0.3,3
+london_tube,,cave,0.9,0.12,2
+london_tube_tunnel,,cave,0.9,0.12,2
+london_tube_ext,,city,0.9,0.2,2
+london_station,,stonecorridor,0.9,0.2,2
+london_westminster,,city,1,0.15,2

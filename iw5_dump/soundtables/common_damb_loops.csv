@@ -1,0 +1,4 @@
+loops,comments,loop_alias,end_alias,duration_min,duration_max,xxxx
+m16_distant,,m16_distant_loop,m16_distant_lastshot,0.25,0.5,
+large_arms,,large_arms_01_loop,large_arms_01_lastshot,0.25,0.5,
+small_arms,,small_arms_01_loop,small_arms_01_lastshot,0.25,0.5,
